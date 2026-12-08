@@ -114,6 +114,10 @@ export default defineConfig({
           { text: 'Создание товара и типы', link: '/docs/product/types' },
           { text: 'Кастомный файл', link: '/docs/product/custom-file' },
           { text: 'Аренда и возврат услуг', link: '/docs/product/rental' },
+          { text: 'Персональный бункер', link: '/docs/product/bunker' },
+          { text: 'Модуль бункера и режимы входа', link: '/docs/product/bunker-module' },
+          { text: 'Ретекстур', link: '/docs/product/retexture' },
+          { text: 'Телепорт трупа', link: '/docs/product/teleport-corpse' },
           { text: '3D-модель товара', link: '/docs/product/3d-model' },
           {
             text: 'Авто-выдача WARGM',
@@ -160,6 +164,10 @@ export default defineConfig({
           {
             text: 'Смена позиции блоков',
             link: '/docs/other/change-sort-order'
+          },
+          {
+            text: 'Интерфейс HotlineTrade в DayZ',
+            link: '/docs/other/dayz-interface'
           },
           {
             text: 'Просмотр/вайп корзины игрока',
