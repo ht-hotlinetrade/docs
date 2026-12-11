@@ -5,7 +5,7 @@ title: Центр документации
 hero:
   name: "Центр документации"
   text: "Всё о запуске и настройке магазина"
-  tagline: Пошаговые инструкции по заказу, подключению сервера, платёжных систем и товаров.
+  tagline: Заказ, сервер, мод для DayZ, оплата и товары.
   actions:
     - theme: brand
       text: Открыть документацию
@@ -16,27 +16,27 @@ hero:
 
 features:
   - title: Заказ и запуск
-    details: Оформление магазина в панели управления и подключение домена.
+    details: Оформить магазин и подключить домен.
     link: /docs/billmgr/order/first
     linkText: Начать
   - title: Подключение сервера
-    details: FTP-доступ к выделенному серверу или серверу на хостинге.
+    details: FTP на своей машине или у хостера.
     link: /docs/server/connecting/vds
     linkText: Подключить
+  - title: Мод для DayZ
+    details: Установка и магазин внутри игры.
+    link: /docs/mod/install
+    linkText: Установить
   - title: Платёжные системы
-    details: ЮMoney, FREEKASSA, PayPalych, Cent, Т-Банк и другие ПС.
+    details: ЮMoney, FreeKassa, PayPalych, Cent, Т-Банк и другие.
     link: /docs/payment-system/other/general-settings
     linkText: Настроить
   - title: Товары
-    details: Типы товаров, зоны выдачи, аренда, Webhook и кастомные файлы.
+    details: Предметы, бункеры, аренда, webhook и свои файлы.
     link: /docs/product/types
     linkText: Подробнее
-  - title: Акции
-    details: Промокоды, скидки, реферальная система и адвент-календарь.
-    link: /docs/promo/promocodes
-    linkText: Подробнее
   - title: Интеграции
-    details: API магазина и подключение нейросетей через MCP.
+    details: API магазина и нейросети через MCP.
     link: /docs/integrations/api
     linkText: Подробнее
 ---

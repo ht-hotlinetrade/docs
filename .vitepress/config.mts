@@ -109,15 +109,28 @@ export default defineConfig({
         ]
       },
       {
+        text: 'Мод для DayZ',
+        items: [
+          { text: 'Установка', link: '/docs/mod/install' },
+          { text: 'Магазин внутри игры', link: '/docs/mod/gameshop' },
+          { text: 'Меню в игре', link: '/docs/other/dayz-interface' },
+          { text: 'Корзина игрока', link: '/docs/other/view-wipe-player-cart' },
+          { text: 'Клавиша открытия магазина', link: '/docs/other/change-keybind' },
+        ]
+      },
+      {
         text: 'Товар',
         items: [
           { text: 'Создание товара и типы', link: '/docs/product/types' },
           { text: 'Кастомный файл', link: '/docs/product/custom-file' },
           { text: 'Аренда и возврат услуг', link: '/docs/product/rental' },
           { text: 'Персональный бункер', link: '/docs/product/bunker' },
-          { text: 'Модуль бункера и режимы входа', link: '/docs/product/bunker-module' },
+          { text: 'Модули для бункера', link: '/docs/product/bunker-module' },
+          { text: 'Защита базы', link: '/docs/product/base-protection' },
           { text: 'Ретекстур', link: '/docs/product/retexture' },
-          { text: 'Телепорт трупа', link: '/docs/product/teleport-corpse' },
+          { text: 'Телепорт трупа и к игроку', link: '/docs/product/teleport-corpse' },
+          { text: 'Отыгранное время', link: '/docs/product/playtime' },
+          { text: 'Товар с полями ввода', link: '/docs/product/input-form' },
           { text: '3D-модель товара', link: '/docs/product/3d-model' },
           {
             text: 'Авто-выдача WARGM',
@@ -156,6 +169,7 @@ export default defineConfig({
         items: [
           { text: 'Основные и дополнительные', link: '/docs/settings/site' },
           { text: 'Дизайн, баннеры, ссылки', link: '/docs/settings/design' },
+          { text: 'Тариф и лицензия', link: '/docs/settings/license' },
         ]
       },
       {
@@ -166,29 +180,18 @@ export default defineConfig({
             link: '/docs/other/change-sort-order'
           },
           {
-            text: 'Интерфейс HotlineTrade в DayZ',
-            link: '/docs/other/dayz-interface'
-          },
-          {
-            text: 'Просмотр/вайп корзины игрока',
-            link: '/docs/other/view-wipe-player-cart'
-          },
-          {
-            text: 'Смена клавиши открытия магазина',
-            link: '/docs/other/change-keybind'
-          },
-          {
             text: 'Подключение уведомлений',
             link: '/docs/other/notifications'
           },
           {
-            text: 'Блокировка',
+            text: 'Блокировки',
             link: '/docs/other/blocking'
           },
           {
             text: 'Перевод средств',
             link: '/docs/other/transfers'
-          }
+          },
+          { text: 'Аналитика и история', link: '/docs/other/analytics' }
         ]
       },
       {
@@ -229,7 +232,7 @@ export default defineConfig({
       {
         text: 'Пользователи',
         items: [
-            { text: 'Назначение сотрудником', link: '/docs/users/set-roles'},
+            { text: 'Сотрудники и роли', link: '/docs/users/set-roles'},
           ]
       },
       {
@@ -242,7 +245,7 @@ export default defineConfig({
       {
         text: 'Кастом страницы',
         items: [
-            { text: 'Демо/гайд по использованию', link: '/docs/custom-pages/demo'},
+            { text: 'Как сделать свою страницу', link: '/docs/custom-pages/demo'},
           ]
       },
     ],
