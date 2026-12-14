@@ -1,4 +1,8 @@
-#### Видео включает в себя 1 и 2 пункт (YouTube)
+# Первый заказ
+
+Магазин запускается в два шага: сначала [оформляете заказ](/docs/billmgr/order/order), потом [подключаете домен](/docs/billmgr/order/connect). Оба шага есть в видео.
+
+#### YouTube
 <iframe
   width="560"
   height="315"
@@ -10,7 +14,7 @@
   allowfullscreen>
 </iframe>
 
-#### Видео включает в себя 1 и 2 пункт (ВК Видео)
+#### VK Видео
 <iframe
   width="560"
   height="315"
@@ -22,8 +26,9 @@
   allowfullscreen>
 </iframe>
 
-# Порядок подключения
-Сначала выполните шаги по оформлению заказа, затем переходите к подключению домена.
+Когда сайт откроется, пройдите по порядку:
 
-1. [Оформляем заказ](https://docs.hotlinetrade.net/docs/billmgr/order/order.html)
-2. [Подключаем домен](https://docs.hotlinetrade.net/docs/billmgr/order/connect.html)
+1. [Подключите игровой сервер](/docs/server/connecting/vds) или [сервер на хостинге](/docs/server/connecting/panel).
+2. [Поставьте мод](/docs/mod/install).
+3. [Подключите платёжную систему](/docs/payment-system/other/general-settings).
+4. [Создайте первые товары](/docs/product/types) и проверьте выдачу на себе.
